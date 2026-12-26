@@ -4,9 +4,9 @@ public class Game {
     private Board _board;
     private Player _player1;
     private Player _player2;
-    private  List<GameObserver> observers;
+    private  List<GameObserver> _observers;
 
-    public Game(Player player1, Player player2) {
+    public Game(Player player1, Player player2 , List<GameObserver> observers ) {
         this._player1 = player1;
         this._player2 = player2;
     }
@@ -36,7 +36,7 @@ public class Game {
     }
 
     private void notifyObservers(String message) {
-        for (GameObserver observer : observers) {
+        for (GameObserver observer : _observers) {
             observer.update(message);
         }
     }
