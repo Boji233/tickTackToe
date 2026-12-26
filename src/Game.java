@@ -16,8 +16,8 @@ public class Game {
             System.out.println(current.getName() + "'s turn; enter a slot number to place "
                     + current.getSymbol() + " in:");
 
-//            int slot = ConsoleInput.getInstance().readSlot(_board);
-//            _board.Place(slot, current.getSymbol());
+            int slot = ConsoleInput.getInstance().readSlot(_board);
+            _board.Place(slot, current.getSymbol());
 
             if (hasWon(current)) {
                 System.out.println("Congratulations! " + current.getName() + " has won! Thanks for playing.");
